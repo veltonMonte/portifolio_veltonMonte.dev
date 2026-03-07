@@ -52,16 +52,14 @@ body::before {
   font-style: normal;
 }
 
-.gimbal-font {
-  font-family: "Gimbal", sans-serif;
-  text-transform: uppercase;
-  display: flex;
-  flex-direction: column;
-  align-items: center; 
-  text-align: center;
-  line-height: 1.1; 
-  width: 100%;
-  letter-spacing: -0.01em;
+.gimbal-font{
+  font-family:"Gimbal",sans-serif;
+  text-transform:uppercase;
+
+  line-height:0.95;
+  letter-spacing:-0.02em;
+
+  word-break:keep-all;
 }
 
 .landing-title {
