@@ -17,7 +17,8 @@ export default function HeroSection() {
   mx-auto
 "
         >
-          FULL STACK <br className="block sm:hidden" /> DEVELOPER
+          FULL STACK <br className="block sm:hidden" />
+          DEVELOPER
         </h1>
       </div>
 
