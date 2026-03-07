@@ -4,7 +4,7 @@ export default function ProjectDescription({ project }: { project: Project }) {
   return (
     <article>
 
-      <h3 className="gimbal-font text-[clamp(18px,4vw,13] text-white mb-6">
+      <h3 className="gimbal-font text-[clamp(18px,4vw,9 text-white mb-6">
         Sobre o Desenvolvimento
       </h3>
 
