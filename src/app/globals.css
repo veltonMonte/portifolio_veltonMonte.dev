@@ -1,269 +1,308 @@
 @import "tailwindcss";
 
+/* =========================
+TRANSITIONS
+========================= */
+
 :root {
   --transition-smooth: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
-/* ===================== */
-/* BASE */
-/* ===================== */
+/* =========================
+RESET
+========================= */
 
-* {
-  box-sizing: border-box;
+*{
+box-sizing:border-box;
 }
 
-body {
-  margin: 0;
-  background-color: #02030a;
-  color: white;
-  min-height: 100vh;
-  overflow-x: hidden;
-  position: relative;
-
-  background-image:
-    radial-gradient(circle at 15% 85%, #7a0000 0%, transparent 40%),
-    radial-gradient(circle at 50% 50%, #0044ff 0%, transparent 55%),
-    radial-gradient(circle at 85% 90%, #3300ff 0%, transparent 45%),
-    radial-gradient(circle at 85% 15%, #ff6a00 0%, transparent 45%);
+html{
+scroll-behavior:smooth;
 }
 
-main{
-  width:100%;
-  max-width:100vw;
-  overflow-x:hidden;
+body{
+margin:0;
+background-color:#02030a;
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+position:relative;
+
+background-image:
+radial-gradient(circle at 15% 85%, #7a0000 0%, transparent 40%),
+radial-gradient(circle at 50% 50%, #0044ff 0%, transparent 55%),
+radial-gradient(circle at 85% 90%, #3300ff 0%, transparent 45%),
+radial-gradient(circle at 85% 15%, #ff6a00 0%, transparent 45%);
 }
 
-/* ===================== */
-/* NOISE EFFECT */
-/* ===================== */
+/* =========================
+NOISE EFFECT
+========================= */
 
 body::before{
-  content:"";
-  position:fixed;
-  inset:-100%;
-  z-index:50;
-  pointer-events:none;
+content:"";
+position:fixed;
+inset:-100%;
+z-index:50;
+pointer-events:none;
 
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='3.5' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='3.5' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 
-  opacity:.15;
-  mix-blend-mode:overlay;
+opacity:.15;
+mix-blend-mode:overlay;
 
-  animation:noise-anim .4s steps(2) infinite;
+animation:noise-anim .4s steps(2) infinite;
 }
 
 @keyframes noise-anim{
-  0%{transform:translate(0,0)}
-  10%{transform:translate(-1%,-1%)}
-  50%{transform:translate(1%,1%)}
-  100%{transform:translate(0,0)}
+0%{transform:translate(0,0)}
+10%{transform:translate(-1%,-1%)}
+50%{transform:translate(1%,1%)}
+100%{transform:translate(0,0)}
 }
 
-/* ===================== */
-/* FONT */
-/* ===================== */
+/* =========================
+FONT
+========================= */
 
 @font-face{
-  font-family:"Gimbal";
-  src:url("/fonts/GimbalExtendedRegular-mLXzP.ttf") format("truetype");
-  font-weight:normal;
-  font-style:normal;
+font-family:"Gimbal";
+src:url("/fonts/GimbalExtendedRegular-mLXzP.ttf") format("truetype");
+font-weight:normal;
+font-style:normal;
 }
+
+/* =========================
+TYPOGRAPHY
+========================= */
 
 .gimbal-font{
-  font-family:"Gimbal",sans-serif;
-  text-transform:uppercase;
+font-family:"Gimbal",sans-serif;
+text-transform:uppercase;
 
-  line-height:.95;
-  letter-spacing:-.02em;
+line-height:.95;
+letter-spacing:-.02em;
 
-  overflow-wrap:break-word;
-  word-break:break-word;
+word-break:keep-all;
+overflow-wrap:normal;
 }
 
-/* ===================== */
-/* HERO TITLES */
-/* ===================== */
+/* =========================
+HERO TITLES
+========================= */
 
 .landing-title{
-  font-size:clamp(32px,8vw,80px);
-  text-align:center;
-  width:100%;
-  max-width:900px;
-  margin:0 auto;
+font-size:clamp(32px,9vw,80px);
+text-align:center;
 
-  line-height:.9;
+width:100%;
+max-width:900px;
+
+margin:0 auto;
+
+line-height:.9;
 }
 
 .hero-title{
-  font-size:clamp(30px,7vw,70px);
-  text-align:center;
+font-size:clamp(30px,8vw,70px);
+text-align:center;
 
-  max-width:900px;
-  margin:0 auto;
+max-width:900px;
+margin:0 auto;
 }
 
-/* ===================== */
-/* GLASS CARD */
-/* ===================== */
+/* =========================
+CARDS
+========================= */
 
 .glass-card{
-  background:rgba(255,255,255,.03);
+background:rgba(255,255,255,.03);
 
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
+backdrop-filter:blur(12px);
+-webkit-backdrop-filter:blur(12px);
 
-  border:1px solid rgba(255,255,255,.1);
+border:1px solid rgba(255,255,255,.1);
 
-  transition:var(--transition-smooth);
+transition:var(--transition-smooth);
 }
 
-/* ===================== */
-/* BUTTONS */
-/* ===================== */
+/* =========================
+BUTTONS
+========================= */
 
 .portfolio-btn{
-  display:inline-block;
+display:inline-block;
 
-  padding:12px 28px;
+padding:12px 28px;
 
-  border:1px solid rgba(255,255,255,.3);
-  border-radius:999px;
+border:1px solid rgba(255,255,255,.3);
+border-radius:999px;
 
-  font-size:11px;
-  letter-spacing:.2em;
+font-size:11px;
+letter-spacing:.2em;
 
-  text-transform:uppercase;
+text-transform:uppercase;
 
-  color:white;
+color:white;
 
-  transition:var(--transition-smooth);
-  cursor:pointer;
+transition:var(--transition-smooth);
+cursor:pointer;
 }
 
 .portfolio-btn:hover{
-  background:white;
-  color:black;
+background:white;
+color:black;
 
-  transform:translateY(-3px);
+transform:translateY(-3px);
 }
 
 .github-link-btn{
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
+display:inline-flex;
+align-items:center;
+gap:8px;
 
-  padding:10px 18px;
+padding:10px 18px;
 
-  border-radius:8px;
+border-radius:8px;
 
-  border:1px solid rgba(255,255,255,.15);
-  background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.15);
+background:rgba(255,255,255,.05);
 
-  transition:var(--transition-smooth);
+transition:var(--transition-smooth);
 }
 
-/* ===================== */
-/* LOGO */
-/* ===================== */
+/* =========================
+LOGO
+========================= */
 
 .brand-logo{
-  letter-spacing:.1em;
-  font-size:22px;
-  color:white;
-  text-decoration:none;
-  white-space:nowrap;
+letter-spacing:.1em;
+font-size:22px;
+color:white;
+text-decoration:none;
+white-space:nowrap;
 }
 
-/* ===================== */
-/* ANIMATIONS */
-/* ===================== */
+/* =========================
+ANIMATIONS
+========================= */
 
 @keyframes fadeInUp{
-  from{
-    opacity:0;
-    transform:translateY(30px);
-    filter:blur(4px);
-  }
 
-  to{
-    opacity:1;
-    transform:translateY(0);
-    filter:blur(0);
-  }
+from{
+opacity:0;
+transform:translateY(30px);
+filter:blur(4px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+filter:blur(0);
+}
+
 }
 
 @keyframes fadeIn{
-  from{opacity:0}
-  to{opacity:1}
+
+from{opacity:0}
+to{opacity:1}
+
 }
 
 .animate-fadeInUp{
-  opacity:0;
-  animation:fadeInUp 1.2s cubic-bezier(.2,.8,.2,1) forwards;
+opacity:0;
+animation:fadeInUp 1.2s cubic-bezier(.2,.8,.2,1) forwards;
 }
 
 .animate-fadeIn{
-  opacity:0;
-  animation:fadeIn 1.2s ease-out forwards;
+opacity:0;
+animation:fadeIn 1.2s ease-out forwards;
 }
 
 .hero-subtitle{
-  opacity:0;
-  animation:fadeInUp 1.2s cubic-bezier(.2,.8,.2,1) forwards;
-  animation-delay:.6s;
+opacity:0;
+animation:fadeInUp 1.2s cubic-bezier(.2,.8,.2,1) forwards;
+animation-delay:.6s;
 }
 
 .delay-200{animation-delay:.2s}
 .delay-400{animation-delay:.4s}
 
-/* ===================== */
-/* FLEX FIXES */
-/* ===================== */
+/* =========================
+FLEX FIX
+========================= */
 
 header .flex{
-  flex-wrap:wrap;
-  align-items:flex-start;
+flex-wrap:wrap;
+align-items:flex-start;
 }
 
-/* ===================== */
-/* RESPONSIVE */
-/* ===================== */
+/* =========================
+MAIN LAYOUT
+========================= */
+
+main{
+width:100%;
+max-width:100vw;
+overflow-x:hidden;
+}
+
+/* =========================
+TABLET
+========================= */
 
 @media (max-width:1024px){
 
-  .landing-title{
-    font-size:clamp(28px,7vw,60px);
-  }
+.landing-title{
+font-size:clamp(30px,8vw,60px);
+}
+
+.hero-title{
+font-size:clamp(28px,7vw,55px);
+}
 
 }
+
+/* =========================
+MOBILE
+========================= */
 
 @media (max-width:768px){
 
-  .gimbal-font{
-    letter-spacing:.02em;
-  }
+.gimbal-font{
+letter-spacing:.02em;
+}
 
 }
 
+/* =========================
+SMALL MOBILE
+========================= */
+
 @media (max-width:640px){
 
-  .landing-title{
-    font-size:clamp(28px,9vw,48px);
-    padding:0 10px;
-  }
+.landing-title{
+font-size:clamp(32px,11vw,48px);
+padding:0 16px;
+}
 
-  .brand-logo{
-    font-size:18px;
-  }
+.hero-title{
+font-size:clamp(28px,10vw,44px);
+padding:0 16px;
+}
 
-  .glass-card{
-    padding:1.5rem !important;
-  }
+.brand-logo{
+font-size:18px;
+}
 
-  .px-6{
-    padding-left:1.25rem;
-    padding-right:1.25rem;
-  }
+.glass-card{
+padding:1.5rem !important;
+}
+
+.px-6{
+padding-left:1.25rem;
+padding-right:1.25rem;
+}
 
 }
