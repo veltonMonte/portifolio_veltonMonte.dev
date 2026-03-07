@@ -79,6 +79,11 @@ body::before {
   margin: 0 auto;
 }
 
+h3 {
+  font-size: clamp(14px, 2vw, 24px);
+  margin-bottom: 1.5rem;
+}
+
 .glass-card {
   background: rgba(255, 255, 255, .03);
   backdrop-filter: blur(12px);
@@ -124,6 +129,10 @@ body::before {
 
   .gimbal-font {
     font-size: 18px !important;
+  }
+
+  h3 {
+    font-size: 14px !important;
   }
 
   .hero-subtitle p {
