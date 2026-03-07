@@ -1,12 +1,11 @@
-import Link from "next/link"
-import { Github, Globe } from "lucide-react"
-import { Project } from "@/types/ProjectTypes"
+import Link from "next/link";
+import { Github, Globe } from "lucide-react";
+import { Project } from "@/types/ProjectTypes";
 
 export default function ProjectHeader({ project }: { project: Project }) {
   return (
     <header className="mb-16">
-
-      <h1 className="gimbal-font text-white text-[clamp(32px,8vw,70px)] mb-6">
+      <h1 className="gimbal-font text-white text-[clamp(28px,5vw,52px)] mb-6">
         {project.title}
       </h1>
 
@@ -19,13 +18,12 @@ export default function ProjectHeader({ project }: { project: Project }) {
       </p>
 
       <div className="flex gap-4 mt-8">
-
         <Link
           href={project.github}
           target="_blank"
           className="github-link-btn flex items-center gap-3"
         >
-          <Github size={18}/>
+          <Github size={18} />
           Code
         </Link>
 
@@ -35,12 +33,11 @@ export default function ProjectHeader({ project }: { project: Project }) {
             target="_blank"
             className="github-link-btn flex items-center gap-3"
           >
-            <Globe size={18}/>
+            <Globe size={18} />
             Live
           </a>
         )}
-
       </div>
     </header>
-  )
+  );
 }
