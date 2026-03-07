@@ -5,7 +5,15 @@ import { Project } from "@/types/ProjectTypes";
 export default function ProjectHeader({ project }: { project: Project }) {
   return (
     <header className="mb-16">
-      <h1 className="gimbal-font text-white text-[clamp(28px,5vw,52px)] mb-6">
+      <h1
+        className="
+  gimbal-font 
+  text-white 
+  /* Mobile: 18px | Scale: 3vw | Max Desktop: 28px */
+  text-[clamp(18px,3vw,28px)] 
+  mb-4
+"
+      >
         {project.title}
       </h1>
 

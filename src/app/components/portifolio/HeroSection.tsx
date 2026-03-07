@@ -3,7 +3,20 @@ export default function HeroSection() {
     <section className="min-h-screen flex flex-col items-center justify-center text-center px-4 sm:px-8 py-20">
       {/* Container do título forçando alinhamento */}
       <div className="flex flex-col items-center w-full">
-        <h1 className="gimbal-font text-white font-light text-[7vw] xs:text-[24px] sm:text-[42px] md:text-[56px] lg:text-[70px] leading-[1.1] tracking-tight animate-fadeInUp max-w-[90vw] mx-auto">
+        <h1
+          className="
+  gimbal-font 
+  text-white 
+  font-light 
+  /* Mobile: 20px | Scale: 4vw | Max Desktop: 36px */
+  text-[clamp(20px,4vw,36px)] 
+  leading-[1.2] 
+  tracking-tight 
+  animate-fadeInUp 
+  max-w-[85vw] 
+  mx-auto
+"
+        >
           FULL STACK <br className="block sm:hidden" /> DEVELOPER
         </h1>
       </div>
