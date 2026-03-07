@@ -9,7 +9,7 @@ export default function ProjectDescription({ project }: { project: Project }) {
   text-white 
   mb-6 
   /* Mobile: 12px fixo | Tablet/Desktop: escala de 18px a 24px */
-  text-[12px] sm:text-[clamp(18px,2vw,15px
+  text-[12px] sm:text-[clamp(18px,2vw,15px)]
 "
       >
         Sobre o Desenvolvimento
