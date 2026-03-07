@@ -126,7 +126,7 @@ body::before {
    ========================= */
 
 @media (max-width: 1024px) {
-  .landing-title { font-size: clamp(26px, 10vw, 55px); }
+  .landing-title { font-size: clamp(26px, 10vw, 50x); }
 }
 
 @media (max-width: 640px) {
@@ -138,7 +138,7 @@ body::before {
   }
   
   .hero-title {
-    font-size: clamp(22px, 10vw, 34px);
+    font-size: clamp(22px, 10vw, 28);
   }
 
   .brand-logo { font-size: 17px; }
