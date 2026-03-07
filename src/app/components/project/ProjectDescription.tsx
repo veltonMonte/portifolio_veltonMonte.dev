@@ -8,8 +8,7 @@ export default function ProjectDescription({ project }: { project: Project }) {
   gimbal-font 
   text-white 
   mb-6 
-  /* Mobile: 14px fixo | Tablet/Desktop: escala suave até 20px */
-  text-[14px] sm:text-[clamp(16px,2vw,20px)]
+  !text-[12px] sm:!text-[clamp(18px,2vw,24px)]
 "
       >
         Sobre o Desenvolvimento
