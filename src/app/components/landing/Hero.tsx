@@ -2,16 +2,20 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <div className="relative z-10 flex flex-col items-center w-full text-center px-4 py-10">
-      <h1 className="gimbal-font landing-title animate-fadeInUp">
-        VELTON <br className="block md:hidden" />
-        MONTEIRO
-      </h1>
+    <div className="relative z-10 flex flex-col items-center justify-center w-full text-center px-4 py-16 md:py-24">
+      {/* Container principal do título para garantir alinhamento perfeito */}
+      <div className="flex flex-col items-center w-full max-w-[90vw] md:max-w-none">
+        <h1 className="gimbal-font landing-title animate-fadeInUp">
+          VELTON <br className="block md:hidden" />
+          MONTEIRO
+        </h1>
+      </div>
 
-      {/* Linha decorativa responsiva */}
-      <div className="w-[30%] max-w-[180px] h-[1px] bg-white/30 mt-8 mb-6 animate-fadeIn delay-400"></div>
+      {/* Linha decorativa centrada */}
+      <div className="w-[30%] max-w-[180px] h-[1px] bg-white/30 mt-10 mb-8 animate-fadeIn delay-400"></div>
 
-      <div className="hero-subtitle">
+      {/* Container de subtítulo com flex-col para garantir alinhamento central */}
+      <div className="hero-subtitle flex flex-col items-center w-full">
         <p className="text-[12px] sm:text-[15px] tracking-[0.2em] uppercase text-white font-light px-2">
           Full Stack Developer
         </p>

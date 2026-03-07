@@ -64,21 +64,25 @@ TYPOGRAPHY (Gimbal)
 .gimbal-font {
   font-family: "Gimbal", sans-serif;
   text-transform: uppercase;
-  line-height: 1.1; /* Aumentado para não cortar letras no mobile */
+  /* Aumentado para 1.1 para não cortar letras e alinhar perfeitamente */
+  line-height: 1.1; 
   text-wrap: balance;
+  text-align: center;
   word-break: normal;
+  letter-spacing: normal;
 }
 
 .landing-title {
-  font-size: clamp(28px, 11vw, 80px);
+  /* Escalonamento de tamanho de fonte responsivo */
+  font-size: clamp(30px, 12vw, 80px); 
   text-align: center;
   width: 100%;
-  max-width: 90vw;
+  max-width: 90vw; /* Garante que não encoste nas bordas laterais */
   margin: 0 auto;
 }
 
 .hero-title {
-  font-size: clamp(26px, 10vw, 70px);
+  font-size: clamp(28px, 10vw, 70px);
   text-align: center;
   max-width: 900px;
   margin: 0 auto;
@@ -118,17 +122,17 @@ COMPONENTS
 RESPONSIVE ADJUSTMENTS
 ========================= */
 @media (max-width: 1024px) {
-  .landing-title { font-size: clamp(24px, 8vw, 48px); }
+  .landing-title { font-size: clamp(26px, 10vw, 48px); }
 }
 
 @media (max-width: 768px) {
-  .gimbal-font { letter-spacing: 0.01em; }
   .px-6 { padding-left: 1.25rem; padding-right: 1.25rem; }
 }
 
 @media (max-width: 640px) {
   .landing-title {
-    font-size: clamp(24px, 12vw, 36px);
+    /* Diminuído o tamanho máximo no mobile para forçar o nome em 2 linhas centradas */
+    font-size: clamp(26px, 13vw, 38px); 
     line-height: 1.1;
     padding: 0 10px;
   }
@@ -137,10 +141,11 @@ RESPONSIVE ADJUSTMENTS
   
   .glass-card { padding: 1.25rem !important; }
 
-  /* Impede que o texto estique o layout lateralmente */
+  /* Impede que o tracking exagerado desalinhe o texto */
   .hero-subtitle p {
-    letter-spacing: 0.12em !important; 
+    letter-spacing: 0.15em !important; 
     word-wrap: break-word;
+    text-align: center;
   }
 }
 
@@ -167,6 +172,7 @@ ANIMATIONS
   animation: fadeIn 1.2s ease-out forwards;
 }
 
+/* Animação que preserva a centralização */
 .hero-subtitle {
   opacity: 0;
   animation: fadeInUp 1s cubic-bezier(.2, .8, .2, 1) forwards;
