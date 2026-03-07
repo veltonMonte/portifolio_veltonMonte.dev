@@ -8,9 +8,9 @@ export default function HeroSection() {
   gimbal-font 
   text-white 
   font-light 
-  /* Mobile: 20px | Scale: 4vw | Max Desktop: 36px */
-  text-[clamp(20px,4vw,36px)] 
-  leading-[1.2] 
+  /* 20px no mobile, subindo até 36px em telas grandes */
+  text-[20px] sm:text-[clamp(24px,3vw,36px)] 
+  leading-[1.1] 
   tracking-tight 
   animate-fadeInUp 
   max-w-[85vw] 
