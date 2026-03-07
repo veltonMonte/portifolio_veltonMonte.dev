@@ -17,7 +17,7 @@ export default function ProjectDescription({ project }: { project: Project }) {
   leading-tight
   "
       >
-        SOBRE O <br className="sm:hidden" />
+        SOBRE O
         DESENVOLVIMENTO
       </h3>
 
