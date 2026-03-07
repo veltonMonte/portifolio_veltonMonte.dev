@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 /* =========================
-TRANSITIONS & RESET
-========================= */
+   1. CONFIGURAÇÕES TÉCNICAS
+   ========================= */
 :root {
   --transition-smooth: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
@@ -22,6 +22,7 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
   position: relative;
+  /* Background Gradiente */
   background-image:
     radial-gradient(circle at 15% 85%, #7a0000 0%, transparent 40%),
     radial-gradient(circle at 50% 50%, #0044ff 0%, transparent 55%),
@@ -29,9 +30,7 @@ body {
     radial-gradient(circle at 85% 15%, #ff6a00 0%, transparent 45%);
 }
 
-/* =========================
-NOISE EFFECT
-========================= */
+/* Efeito de Ruído (Noise) */
 body::before {
   content: "";
   position: fixed;
@@ -52,8 +51,8 @@ body::before {
 }
 
 /* =========================
-TYPOGRAPHY (Gimbal)
-========================= */
+   2. TIPOGRAFIA & ALINHAMENTO
+   ========================= */
 @font-face {
   font-family: "Gimbal";
   src: url("/fonts/GimbalExtendedRegular-mLXzP.ttf") format("truetype");
@@ -64,33 +63,36 @@ TYPOGRAPHY (Gimbal)
 .gimbal-font {
   font-family: "Gimbal", sans-serif;
   text-transform: uppercase;
-  /* Aumentado para 1.1 para não cortar letras e alinhar perfeitamente */
+  /* Força a centralização de cada linha individualmente */
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center;
   line-height: 1.1; 
-  text-wrap: balance;
-  text-align: center;
-  word-break: normal;
-  letter-spacing: normal;
-}
-
-.landing-title {
-  /* Escalonamento de tamanho de fonte responsivo */
-  font-size: clamp(30px, 12vw, 80px); 
-  text-align: center;
   width: 100%;
-  max-width: 90vw; /* Garante que não encoste nas bordas laterais */
-  margin: 0 auto;
+  letter-spacing: -0.01em;
 }
 
+/* Estilo para o Hero Principal */
+.landing-title {
+  font-size: clamp(28px, 9vw, 85px); 
+  width: 100%;
+  max-width: 95vw;
+  margin: 0 auto;
+  text-wrap: balance;
+}
+
+/* Estilo para Seções Internas */
 .hero-title {
-  font-size: clamp(28px, 10vw, 70px);
+  font-size: clamp(26px, 8vw, 70px);
   text-align: center;
   max-width: 900px;
   margin: 0 auto;
 }
 
 /* =========================
-COMPONENTS
-========================= */
+   3. COMPONENTES (GLASS & BTN)
+   ========================= */
 .glass-card {
   background: rgba(255, 255, 255, .03);
   backdrop-filter: blur(12px);
@@ -101,10 +103,10 @@ COMPONENTS
 
 .portfolio-btn {
   display: inline-block;
-  padding: 10px 24px;
+  padding: 12px 32px;
   border: 1px solid rgba(255, 255, 255, .3);
   border-radius: 999px;
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: white;
@@ -116,44 +118,52 @@ COMPONENTS
   background: white;
   color: black;
   transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
 
 /* =========================
-RESPONSIVE ADJUSTMENTS
-========================= */
-@media (max-width: 1024px) {
-  .landing-title { font-size: clamp(26px, 10vw, 48px); }
-}
+   4. MEDIA QUERIES (MOBILE)
+   ========================= */
 
-@media (max-width: 768px) {
-  .px-6 { padding-left: 1.25rem; padding-right: 1.25rem; }
+@media (max-width: 1024px) {
+  .landing-title { font-size: clamp(26px, 10vw, 55px); }
 }
 
 @media (max-width: 640px) {
+  /* Garante que o texto ocupe a largura sem vazar */
   .landing-title {
-    /* Diminuído o tamanho máximo no mobile para forçar o nome em 2 linhas centradas */
-    font-size: clamp(26px, 13vw, 38px); 
-    line-height: 1.1;
-    padding: 0 10px;
+    font-size: clamp(24px, 11vw, 38px);
+    padding: 0 15px;
+    line-height: 1.05;
   }
   
-  .brand-logo { font-size: 16px; }
-  
-  .glass-card { padding: 1.25rem !important; }
+  .hero-title {
+    font-size: clamp(22px, 10vw, 34px);
+  }
 
-  /* Impede que o tracking exagerado desalinhe o texto */
+  .brand-logo { font-size: 17px; }
+
+  /* Centralização forçada do subtítulo */
   .hero-subtitle p {
-    letter-spacing: 0.15em !important; 
-    word-wrap: break-word;
+    letter-spacing: 0.12em !important;
     text-align: center;
+    max-width: 85vw;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Ajuste na linha separadora para não descentralizar */
+  div.w-\[40\%\] {
+    margin-left: auto !important;
+    margin-right: auto !important;
   }
 }
 
 /* =========================
-ANIMATIONS
-========================= */
+   5. ANIMAÇÕES
+   ========================= */
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); filter: blur(4px); }
+  from { opacity: 0; transform: translateY(25px); filter: blur(5px); }
   to { opacity: 1; transform: translateY(0); filter: blur(0); }
 }
 
@@ -164,19 +174,18 @@ ANIMATIONS
 
 .animate-fadeInUp {
   opacity: 0;
-  animation: fadeInUp 1s cubic-bezier(.2, .8, .2, 1) forwards;
+  animation: fadeInUp 1.2s cubic-bezier(.2, .8, .2, 1) forwards;
 }
 
 .animate-fadeIn {
   opacity: 0;
-  animation: fadeIn 1.2s ease-out forwards;
+  animation: fadeIn 1.5s ease-out forwards;
 }
 
-/* Animação que preserva a centralização */
 .hero-subtitle {
   opacity: 0;
-  animation: fadeInUp 1s cubic-bezier(.2, .8, .2, 1) forwards;
-  animation-delay: .5s;
+  animation: fadeInUp 1.2s cubic-bezier(.2, .8, .2, 1) forwards;
+  animation-delay: 0.6s;
 }
 
-.delay-400 { animation-delay: .4s; }
+.delay-400 { animation-delay: 0.4s; }

@@ -5,9 +5,9 @@ export default function Hero() {
     <div className="relative z-10 flex flex-col items-center justify-center w-full text-center px-4 py-16 md:py-24">
       {/* Container principal do título para garantir alinhamento perfeito */}
       <div className="flex flex-col items-center w-full max-w-[90vw] md:max-w-none">
-        <h1 className="gimbal-font landing-title animate-fadeInUp">
-          VELTON <br className="block md:hidden" />
-          MONTEIRO
+        <h1 className="gimbal-font landing-title animate-fadeInUp flex flex-col items-center">
+          <span className="block">VELTON</span>
+          <span className="block md:inline md:ml-4">MONTEIRO</span>
         </h1>
       </div>
 
