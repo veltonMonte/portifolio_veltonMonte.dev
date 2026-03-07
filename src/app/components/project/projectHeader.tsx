@@ -8,9 +8,11 @@ export default function ProjectHeader({ project }: { project: Project }) {
       <h1
         className="
   gimbal-font 
+  !items-start 
+  !text-left 
   text-white 
-  /* 16px no mobile, subindo até 24px em telas grandes */
-  text-[16px] sm:text-[clamp(18px,2vw,24px)] 
+  /* Mobile fixo 16px | Desktop aumenta para 32px */
+  text-[16px] sm:text-[32px] 
   mb-4
 "
       >

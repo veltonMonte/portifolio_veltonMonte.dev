@@ -1,8 +1,5 @@
 @import "tailwindcss";
 
-/* =========================
-   1. CONFIGURAÇÕES TÉCNICAS
-   ========================= */
 :root {
   --transition-smooth: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
@@ -29,7 +26,6 @@ body {
     radial-gradient(circle at 85% 15%, #ff6a00 0%, transparent 45%);
 }
 
-/* Efeito de Ruído (Noise) */
 body::before {
   content: "";
   position: fixed;
@@ -49,9 +45,6 @@ body::before {
   100% { transform: translate(0,0) }
 }
 
-/* =========================
-   2. TIPOGRAFIA & ALINHAMENTO
-   ========================= */
 @font-face {
   font-family: "Gimbal";
   src: url("/fonts/GimbalExtendedRegular-mLXzP.ttf") format("truetype");
@@ -71,26 +64,21 @@ body::before {
   letter-spacing: -0.01em;
 }
 
-/* Reduzido em ~50% (Desktop era 85px, agora max 42px) */
 .landing-title {
-  font-size: clamp(20px, 5vw, 42px); 
+  font-size: clamp(20px, 5vw, 72px); 
   width: 100%;
-  max-width: 80vw;
+  max-width: 90vw;
   margin: 0 auto;
   text-wrap: balance;
 }
 
-/* Reduzido em ~50% (Desktop era 70px, agora max 35px) */
 .hero-title {
-  font-size: clamp(18px, 4vw, 35px);
+  font-size: clamp(18px, 4vw, 60px);
   text-align: center;
-  max-width: 800px;
+  max-width: 900px;
   margin: 0 auto;
 }
 
-/* =========================
-   3. COMPONENTES (GLASS & BTN)
-   ========================= */
 .glass-card {
   background: rgba(255, 255, 255, .03);
   backdrop-filter: blur(12px);
@@ -118,38 +106,25 @@ body::before {
   transform: translateY(-2px);
 }
 
-/* =========================
-   4. MEDIA QUERIES (MOBILE)
-   ========================= */
-
 @media (max-width: 1024px) {
-  .landing-title { font-size: clamp(18px, 6vw, 32px); }
+  .landing-title { font-size: clamp(18px, 6vw, 48px); }
 }
 
-/* =========================
-   4. MEDIA QUERIES (MOBILE)
-   ========================= */
-
 @media (max-width: 640px) {
-  /* Forçamos o título a ser fixo e pequeno no mobile */
   .landing-title {
-    font-size: 22px !important; 
+    font-size: 18px !important; 
     padding: 0 10px;
     line-height: 1.1;
   }
   
-  /* Forçamos o hero-title (seções internas) a ser pequeno */
   .hero-title {
-    font-size: 20px !important;
+    font-size: 18px !important;
     padding: 0 10px;
   }
 
-  /* Opcional: Garante que qualquer texto dentro do Hero não estoure */
   .gimbal-font {
-    font-size: 22px !important;
+    font-size: 18px !important;
   }
-
-  .brand-logo { font-size: 14px; }
 
   .hero-subtitle p {
     letter-spacing: 0.1em !important;
@@ -160,16 +135,14 @@ body::before {
     margin-right: auto;
   }
 
-  div.w-\[40\%\] {
-    width: 20% !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+  div.w-\[40\%\], 
+  div.w-\[30\%\] {
+    width: 15% !important;
+    margin-top: 15px !important;
+    margin-bottom: 15px !important;
   }
 }
 
-/* =========================
-   5. ANIMAÇÕES
-   ========================= */
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(15px); filter: blur(3px); }
   to { opacity: 1; transform: translateY(0); filter: blur(0); }
