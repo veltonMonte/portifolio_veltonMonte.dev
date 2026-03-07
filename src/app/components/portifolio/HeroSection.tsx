@@ -1,29 +1,31 @@
 export default function HeroSection() {
   return (
-    <section className="min-h-screen flex flex-col items-center justify-center text-center px-6">
-
+    <section className="min-h-screen flex flex-col items-center justify-center text-center px-4 sm:px-8">
       <h1
         className="
         gimbal-font
         text-white
         font-light
-        leading-[0.9]
-        tracking-[-0.02em]
-        text-[32px]
+        /* Ajuste de escala para mobile extremo */
+        text-[28px]
         sm:text-[42px]
         md:text-[56px]
         lg:text-[70px]
+        /* Evita sobreposição de linhas */
+        leading-[1.1]
+        sm:leading-[0.9]
+        tracking-tight
         animate-fadeInUp
         max-w-[95vw]
+        mx-auto
         "
       >
-        FULL STACK <br className="hidden sm:block" /> DEVELOPER
+        FULL STACK <br className="block sm:hidden" /> DEVELOPER
       </h1>
 
-      <p className="mt-6 text-white/50 max-w-xl uppercase tracking-[0.15em] text-[11px] sm:text-[12px] animate-fadeInUp">
+      <p className="mt-6 text-white/50 max-w-md sm:max-w-xl uppercase tracking-[0.12em] text-[10px] sm:text-[12px] animate-fadeInUp px-4">
         Focused on scalable architecture and clean code.
       </p>
-
     </section>
   );
 }
