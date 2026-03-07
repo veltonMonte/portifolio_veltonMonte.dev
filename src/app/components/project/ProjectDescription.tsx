@@ -11,7 +11,7 @@ export default function ProjectDescription({ project }: { project: Project }) {
     /* Reduzimos a letra e o espaçamento para comprimir a largura */
     tracking-tighter 
     text-[10px] 
-    sm:text-[clamp(14px,2vw,18px)]
+    sm:text-[clamp(10px,2vw,13px)]
     max-w-[80vw]
     mx-auto
   "
