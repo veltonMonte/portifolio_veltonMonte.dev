@@ -5,15 +5,18 @@ export default function ProjectDescription({ project }: { project: Project }) {
     <article>
 <h3
   className="
-    gimbal-font 
-    text-white 
-    mb-6 
-    /* Reduzimos a letra e o espaçamento para comprimir a largura */
-    tracking-tighter 
-    text-[10px] 
-    sm:text-[clamp(10px,2vw,13px)]
-    max-w-[80vw]
-    mx-auto
+  gimbal-font
+  text-white
+  mb-6
+  tracking-tight
+  text-[9px]
+  sm:text-[12px]
+  md:text-[14px]
+  max-w-[220px]
+  sm:max-w-none
+  mx-auto
+  text-center
+  leading-tight
   "
 >
   Sobre o Desenvolvimento
