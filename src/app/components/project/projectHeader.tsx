@@ -5,19 +5,17 @@ import { Project } from "@/types/ProjectTypes";
 export default function ProjectHeader({ project }: { project: Project }) {
   return (
     <header className="mb-16">
-      <h1
+      <h3
         className="
   gimbal-font 
-  !items-start 
-  !text-left 
   text-white 
-  /* Mobile fixo 16px | Desktop aumenta para 32px */
-  text-[16px] sm:text-[32px] 
-  mb-4
+  mb-6 
+  /* Mobile: 12px fixo | Tablet/Desktop: escala de 18px a 24px */
+  text-[12px] sm:text-[clamp(18px,2vw,24px)]
 "
       >
-        {project.title}
-      </h1>
+        Sobre o Desenvolvimento
+      </h3>
 
       <p className="text-white/40 uppercase tracking-[0.3em] text-xs mb-6">
         {project.category}
