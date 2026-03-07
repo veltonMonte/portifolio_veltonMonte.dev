@@ -1,0 +1,51 @@
+import { Project } from "@/types/ProjectTypes"
+
+export default function ProjectSpecs({ project }: { project: Project }) {
+  return (
+    <aside className="space-y-12">
+
+      <div className="glass-card p-8 rounded-2xl border-white/5">
+
+        <h3 className="text-white/60 text-xs uppercase tracking-[0.35em] mb-6">
+          Especificações
+        </h3>
+
+        <div className="space-y-6">
+
+          <div>
+            <p className="text-white/50 text-xs uppercase mb-1">Ano</p>
+            <p className="text-white text-lg font-light">
+              {project.stats.year}
+            </p>
+          </div>
+
+          <div>
+
+            <p className="text-white/50 text-xs uppercase mb-1">
+              Stack Principal
+            </p>
+
+            <div className="flex flex-wrap gap-2 mt-3">
+
+              {project.stack.map((tech) => (
+
+                <span
+                  key={tech}
+                  className="text-xs border border-white/10 px-3 py-1 rounded text-white/80 uppercase"
+                >
+                  {tech}
+                </span>
+
+              ))}
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </aside>
+  )
+}

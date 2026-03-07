@@ -11,12 +11,12 @@ export default function ContactSection() {
           </h2>
 
           <div className="flex flex-col md:flex-row justify-center gap-12">
-            <a href="mailto:velton@dev.com" className="flex gap-3">
-              <Mail size={20} /> velton@dev.com
+            <a href="mailto:veltonmonteirodev@gmail.com" className="flex gap-3">
+              <Mail size={20} /> veltonmonteirodev@gmail.com
             </a>
 
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/velton-monteiro-3b8717350/"
               target="_blank"
               className="flex gap-3"
             >
