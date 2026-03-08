@@ -4,7 +4,7 @@ export default function ProjectSpecs({ project }: { project: Project }) {
   return (
     <aside className="space-y-12">
 
-      <div className="glass-card p-8 rounded-2xl border-white/5">
+      <div className="glass-card p-8 rounded-2xl border-white/5 max-w-sm">
 
         <h3 className="text-white/60 text-xs uppercase tracking-[0.35em] mb-6">
           Especificações

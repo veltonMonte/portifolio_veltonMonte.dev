@@ -9,6 +9,7 @@ export default function ProjectImage({ project }: { project: Project }) {
         src={project.img}
         alt={project.title}
         fill
+        sizes="(max-width: 1024px) 100vw, 66vw"
         className="object-cover"
       />
 

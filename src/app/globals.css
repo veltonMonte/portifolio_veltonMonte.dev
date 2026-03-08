@@ -10,6 +10,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -24,6 +25,7 @@ body {
     radial-gradient(circle at 50% 50%, #0044ff 0%, transparent 55%),
     radial-gradient(circle at 85% 90%, #3300ff 0%, transparent 45%),
     radial-gradient(circle at 85% 15%, #ff6a00 0%, transparent 45%);
+  overflow-x: hidden;
 }
 
 body::before {
@@ -39,10 +41,21 @@ body::before {
 }
 
 @keyframes noise-anim {
-  0% { transform: translate(0,0) }
-  10% { transform: translate(-1%,-1%) }
-  50% { transform: translate(1%,1%) }
-  100% { transform: translate(0,0) }
+  0% {
+    transform: translate(0, 0)
+  }
+
+  10% {
+    transform: translate(-1%, -1%)
+  }
+
+  50% {
+    transform: translate(1%, 1%)
+  }
+
+  100% {
+    transform: translate(0, 0)
+  }
 }
 
 @font-face {
@@ -55,15 +68,18 @@ body::before {
 .gimbal-font{
   font-family:"Gimbal",sans-serif;
   text-transform:uppercase;
-
   line-height:0.95;
   letter-spacing:-0.02em;
 
-  word-break:keep-all;
+  hyphens:auto;
+  -webkit-hyphens:auto;
+  -ms-hyphens:auto;
+
+  overflow-wrap:break-word;
 }
 
 .landing-title {
-  font-size: clamp(20px, 5vw, 72px); 
+  font-size: clamp(20px, 5vw, 72px);
   width: 100%;
   max-width: 90vw;
   margin: 0 auto;
@@ -110,16 +126,18 @@ h3 {
 }
 
 @media (max-width: 1024px) {
-  .landing-title { font-size: clamp(18px, 6vw, 48px); }
+  .landing-title {
+    font-size: clamp(18px, 6vw, 48px);
+  }
 }
 
 @media (max-width: 640px) {
   .landing-title {
-    font-size: 18px !important; 
+    font-size: 18px !important;
     padding: 0 10px;
     line-height: 1.1;
   }
-  
+
   .hero-title {
     font-size: 18px !important;
     padding: 0 10px;
@@ -142,7 +160,7 @@ h3 {
     margin-right: auto;
   }
 
-  div.w-\[40\%\], 
+  div.w-\[40\%\],
   div.w-\[30\%\] {
     width: 15% !important;
     margin-top: 15px !important;
@@ -151,13 +169,27 @@ h3 {
 }
 
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(15px); filter: blur(3px); }
-  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+    filter: blur(3px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
 }
 
 .animate-fadeInUp {
@@ -176,4 +208,6 @@ h3 {
   animation-delay: 0.5s;
 }
 
-.delay-400 { animation-delay: 0.4s; }
+.delay-400 {
+  animation-delay: 0.4s;
+}
