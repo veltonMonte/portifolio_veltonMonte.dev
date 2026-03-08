@@ -10,7 +10,7 @@ export default function ProjectDescription({ project }: { project: Project }) {
   mb-6
   text-center
   tracking-tight
-  text-[clamp(4px,3vw,10px)]
+  text-[clamp(4px,3vw,6px)]
   max-w-[90vw]
   mx-auto
   leading-tight
