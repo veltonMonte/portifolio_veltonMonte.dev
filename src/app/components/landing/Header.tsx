@@ -18,7 +18,6 @@ export default function Header() {
       >
         <Github size={20} strokeWidth={1.5} />
         <span className="ml-2 text-[10px] tracking-[0.2em] uppercase hidden sm:inline">
-          GitHub
         </span>
       </a>
     </header>
