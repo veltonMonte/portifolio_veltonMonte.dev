@@ -17,11 +17,11 @@ export default function Hero() {
       {/* Container de subtítulo com flex-col para garantir alinhamento central */}
       <div className="hero-subtitle flex flex-col items-center w-full">
         <p className="text-[12px] sm:text-[15px] tracking-[0.2em] uppercase text-white font-light px-2">
-          Full Stack Developer
+          Desenvolvedor Full Stack
         </p>
 
         <p className="mt-2 text-[10px] sm:text-[12px] uppercase tracking-[0.15em] text-white/70 px-4">
-          Building modern web applications
+          Construindo aplicações web modernas
         </p>
 
         <Link href="/portifolio" className="portfolio-btn mt-10 inline-block">

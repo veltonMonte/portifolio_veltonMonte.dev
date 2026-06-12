@@ -12,7 +12,7 @@ export default function AboutSection() {
             <div className="flex items-center gap-4 mb-8">
               <User className="text-purple-400" size={24} />
               <h2 className="text-2xl uppercase tracking-[0.3em] font-light">
-                About Me
+                Sobre mim
               </h2>
             </div>
 
@@ -44,12 +44,12 @@ export default function AboutSection() {
 
               &nbsp;&nbsp;role:{" "}
               <span className="text-orange-300">
-                "Full Stack Developer"
+                "Desenvolvedor Full Stack"
               </span>, <br />
 
               &nbsp;&nbsp;passion:{" "}
               <span className="text-orange-300">
-                "Scalable Systems"
+                "Sistemas escaláveis"
               </span>, <br />
 
               &nbsp;&nbsp;location:{" "}
@@ -59,7 +59,7 @@ export default function AboutSection() {
 
               &nbsp;&nbsp;status:{" "}
               <span className="text-green-400">
-                "Building the future"
+                "Construindo o futuro"
               </span> <br />
 
               {"}"};

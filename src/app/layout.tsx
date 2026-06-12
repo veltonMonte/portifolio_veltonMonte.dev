@@ -3,7 +3,7 @@ import AuroraBackground from "./components/AuroraBackground";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Velton Monteiro | Full Stack Developer",
+  title: "Velton Monteiro | Desenvolvedor Full Stack",
   description:
     "Portfólio de Velton Monteiro, desenvolvedor Full Stack especializado em React, Next.js, Node.js, NestJS e Java.",
   icons: {
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Velton Monteiro | Full Stack Developer",
+    title: "Velton Monteiro | Desenvolvedor Full Stack",
     description:
       "Portfólio de desenvolvedor Full Stack com projetos em React, Next.js, NestJS e Java.",
     url: "https://seusite.com",

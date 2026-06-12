@@ -9,7 +9,7 @@ export default function StackSection() {
         <div className="flex items-center gap-4 mb-16">
           <Layers className="text-blue-400" size={24} />
           <h2 className="text-2xl uppercase tracking-[0.3em] font-light">
-            Tech Stack
+            Tecnologias
           </h2>
         </div>
 
@@ -22,7 +22,7 @@ export default function StackSection() {
           <StackItem name="TypeScript" logo="typescript" color="3178C6" />
           <StackItem name="Java" logo="openjdk" color="FFA500" />
           <StackItem name="Docker" logo="docker" color="2496ED" />
-          <StackItem name="Prisma" logo="prisma" color="2D3748" />
+          <StackItem name="Prisma" logo="prisma" color="2B64F6" />
           <StackItem name="Git" logo="git" color="F05032" />
         </div>
       </Reveal>

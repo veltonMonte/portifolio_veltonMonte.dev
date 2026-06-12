@@ -6,16 +6,7 @@ export default function ProjectHeader({ project }: { project: Project }) {
   return (
     <header className="mb-16">
 
-      <h1
-        className="
-        gimbal-font
-        text-white
-        text-[20px] sm:text-[32px]
-        mb-4
-        text-left
-        break-words
-      "
-      >
+      <h1 className="gimbal-font text-white text-[20px] sm:text-[32px] mb-4 text-left break-words">
         {project.title}
       </h1>
 
@@ -23,16 +14,7 @@ export default function ProjectHeader({ project }: { project: Project }) {
         {project.category}
       </p>
 
-      <p
-        className="
-        text-white/80
-        text-lg md:text-xl
-        max-w-2xl
-        font-light
-        leading-relaxed
-        break-words
-      "
-      >
+      <p className="text-white/80 text-lg md:text-xl max-w-2xl font-light leading-relaxed break-words">
         {project.description}
       </p>
 

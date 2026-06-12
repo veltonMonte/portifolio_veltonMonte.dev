@@ -70,4 +70,52 @@ export const PROJECTS_DATABASE = {
 
     img: "/imgs/ecommerce.png",
   },
+
+  "codigo-em-video": {
+    title: "Código em Vídeo",
+    category: "Plataforma Educacional com Assistente de IA",
+
+    description:
+      "Plataforma com conteúdos em vídeo e um tutor de IA (Cody) integrado via API GROQ para auxiliar alunos.",
+
+    longDescription:
+      "Código em Vídeo é um projeto educativo que combina frontend em React com backend em NestJS e integração com uma API baseada em GROQ para fornecer um tutor de IA chamado Cody. O tutor ajuda os alunos respondendo dúvidas, sugerindo exercícios e explicando trechos de código. A arquitetura usa TypeScript, comunicação segura entre frontend e backend, e componentes reutilizáveis para apresentar vídeos, quizzes e assistente interativo.",
+
+    stack: ["React", "NestJS", "TypeScript", "GROQ", "AI Integration"],
+
+    github: "#",
+    live: "#",
+
+    stats: {
+      year: "2026",
+      role: "Full Stack Developer",
+      duration: "2 meses",
+    },
+
+    img: "/imgs/codigoEmVideo.png",
+  },
+
+  "jornal-universitario": {
+    title: "Jornal Universitário",
+    category: "Plataforma Web",
+
+    description:
+      "Plataforma de notícias acadêmicas com backend em Spring Boot e frontend em React.",
+
+    longDescription:
+      "Jornal Universitário é uma plataforma para publicação de notícias e artigos acadêmicos. Atuei principalmente no backend (APIs, autenticação e integração com mensageria) e dei suporte em partes do frontend React. O projeto foi conteinerizado com Docker e utiliza mensageria para processamento assíncrono de tarefas.",
+
+    stack: ["Spring Boot", "React", "Docker", "Messaging"],
+
+    github: "#",
+    live: "#",
+
+    stats: {
+      year: "2025",
+      role: "Backend Developer",
+      duration: "3 meses",
+    },
+
+    img: "/imgs/2026-06-12_01-44.png",
+  },
 };

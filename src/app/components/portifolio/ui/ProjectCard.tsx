@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { getTechClasses } from "@/lib/techColors";
 
 export default function ProjectCard({
   id,
@@ -42,7 +43,9 @@ export default function ProjectCard({
         {techs.map((t) => (
           <span
             key={t}
-            className="text-[8px] border border-white/10 px-2 py-1 rounded-full text-white/40 lowercase"
+            className={`text-[9px] px-2 py-1 rounded-full lowercase font-medium ${getTechClasses(
+              t
+            )}`}
           >
             {t}
           </span>

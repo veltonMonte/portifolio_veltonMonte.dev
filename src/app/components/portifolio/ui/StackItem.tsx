@@ -12,9 +12,12 @@ export default function StackItem({
       <img
         src={`https://cdn.simpleicons.org/${logo}/${color}`}
         alt={name}
-        className="w-10 h-10 opacity-50 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0"
+        className="w-10 h-10 transition-opacity"
       />
-      <span className="text-[9px] tracking-[0.2em] uppercase text-white/40 group-hover:text-white transition-colors text-center">
+      <span
+        className="text-[9px] tracking-[0.2em] uppercase transition-colors text-center font-medium"
+        style={{ color: `#${color}` }}
+      >
         {name}
       </span>
     </div>

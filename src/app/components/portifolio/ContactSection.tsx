@@ -7,7 +7,7 @@ export default function ContactSection() {
       <Reveal>
         <div className="max-w-2xl mx-auto glass-card p-12 border-white/5">
           <h2 className="text-2xl uppercase tracking-[0.3em] mb-8 font-light">
-            Contact
+            Contato
           </h2>
 
           <div className="flex flex-col md:flex-row justify-center gap-12">

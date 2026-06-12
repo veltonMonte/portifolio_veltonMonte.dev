@@ -1,4 +1,5 @@
 import { Project } from "@/types/ProjectTypes"
+import { getTechClasses } from "@/lib/techColors"
 
 export default function ProjectSpecs({ project }: { project: Project }) {
   return (
@@ -31,7 +32,9 @@ export default function ProjectSpecs({ project }: { project: Project }) {
 
                 <span
                   key={tech}
-                  className="text-xs border border-white/10 px-3 py-1 rounded text-white/80 uppercase"
+                  className={`text-xs px-3 py-1 rounded uppercase ${getTechClasses(
+                    tech
+                  )}`}
                 >
                   {tech}
                 </span>

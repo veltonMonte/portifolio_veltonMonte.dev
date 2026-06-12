@@ -15,13 +15,18 @@ export default function Navbar({
       </Link>
 
       <div className="hidden md:flex gap-10 text-[20px] uppercase tracking-[0.6em] text-white/70 font-light">
-        {["stack", "projects", "about", "contact"].map((id) => (
+        {[
+          { id: "stack", label: "Tecnologias" },
+          { id: "projects", label: "Projetos" },
+          { id: "about", label: "Sobre" },
+          { id: "contact", label: "Contato" },
+        ].map((item) => (
           <button
-            key={id}
-            onClick={() => scrollToSection(id)}
+            key={item.id}
+            onClick={() => scrollToSection(item.id)}
             className="hover:text-white transition-colors"
           >
-            {id}
+            {item.label}
           </button>
         ))}
       </div>
